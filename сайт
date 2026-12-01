@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Реклама и связи с общественностью — МПГУ</title>
+<style>
+:root {
+  --bg: #151519;
+  --panel: #202026;
+  --panel2: #292930;
+  --red: #c8202f;
+  --red-light: #ed3948;
+  --text: #f5f3ef;
+  --muted: #aaa8b0;
+  --line: #38383f;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(21,21,25,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 17px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.logo {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 19px;
+}
+.logo span { color: var(--red-light); }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+nav a { color: var(--muted); font-size: 13px; }
+nav a:hover { color: white; }
+section {
+  max-width: 1180px;
+  margin: auto;
+  padding: 90px 24px;
+}
+.hero {
+  max-width: none;
+  min-height: 650px;
+  padding: 90px max(24px, calc((100% - 1132px)/2));
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 40px;
+  background: #151519;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-photo {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #633039;
+  box-shadow: 0 15px 50px #0008;
+}
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-photo { height: 270px; }
+}
+}
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Московский педагогический государственный университет</div>
+    <h1>Реклама и связи с общественностью — <span>создавай коммуникации будущего</span></h1>
+    <p>Осваивай мир медиа, рекламы и PR. Учись создавать идеи, работать с аудиторией и превращать проекты в реальные истории.</p>
+    <div class="actions">
+      <a class="btn" href="#admission">Узнать о поступлении</a>
+      <a class="btn outline" href="#study">Посмотреть программу</a>
+    </div>
+  </div>
+
+  <div>
+    <img class="hero-photo"
+      src="https://media.360.ru/get_resized/nF87RBSY4izVExqeqlwMLFsg3-M%3D/1920x1080/filters%3Ars%28fill-down%29%3Aformat%28webp%29/YXJ0aWNsZXMvaW1hZ2UvMjAyNS8xMi9hcnRpY2xlc2ltYWdlMjAyNTEycGhvdG8tMjAyNS0xMi0xNy0xNi00My0wMC1nenBwYms3LmpwZw.webp"
+      alt="Студенты на мероприятии в МПГУ">
+    <p style="font-size:12px;color:#aaa">
+      Фото: <a href="https://360.ru/news/mosobl/minobrazovanija-podmoskovja-provelo-den-karery-dlja-studentov-mpgu/" target="_blank">репортаж 360.ru</a>
+    </p>
+  </div>
+</section>
+}
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.04;
+  margin: 22px 0;
+  letter-spacing: -2px;
+}
+h1 span, h2 span { color: var(--red-light); }
+.hero p {
+  max-width: 620px;
+  color: #c6c3ca;
+  font-size: 18px;
+}
+.actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 32px; }
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 4px;
+  background: var(--red);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  transition: .2s;
+}
+.btn:hover { background: var(--red-light); transform: translateY(-2px); }
+.btn.outline { background: transparent; border: 1px solid #77727a; }
+.btn.outline:hover { border-color: var(--red-light); }
+.section-label {
+  color: var(--red-light);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.15;
+  margin: 12px 0 20px;
+}
+.lead { color: var(--muted); max-width: 760px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 36px;
+}
+.card {
+  padding: 26px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.card:hover { border-color: #8d2934; }
+.card .number {
+  color: var(--red-light);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.card h3 { margin: 12px 0 8px; font-size: 20px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+.visual {
+  min-height: 340px;
+  border-radius: 8px;
+  background:
+    linear-gradient(145deg, rgba(200,32,47,.65), rgba(32,32,38,.3)),
+    repeating-linear-gradient(135deg, #292930 0 18px, #202026 18px 36px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #493039;
+}
+.visual strong { font-size: 34px; line-height: 1.15; }
+.dark-section {
+  max-width: none;
+  background: #1b1b21;
+}
+.dark-inner { max-width: 1132px; margin: auto; }
+ul.clean { padding-left: 20px; color: var(--muted); }
+ul.clean li { margin: 10px 0; }
+.highlight {
+  border-left: 3px solid var(--red);
+  padding: 15px 20px;
+  background: #242127;
+  color: #d6d2d7;
+  margin-top: 24px;
+}
+.steps { display: grid; gap: 14px; margin-top: 30px; }
+.step {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: var(--panel);
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+.step b { color: var(--red-light); font-size: 22px; }
+.step p { margin: 3px 0 0; color: var(--muted); }
+footer {
+  padding: 45px 24px;
+  border-top: 1px solid var(--line);
+  background: #101014;
+}
+.footer-inner {
+  max-width: 1132px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+footer p { color: var(--muted); font-size: 13px; }
+footer a { color: var(--red-light); }
+@media (max-width: 800px) {
+  nav { display: none; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; gap: 25px; }
+  section { padding: 65px 22px; }
+  .hero { min-height: 570px; padding: 85px 22px; }
+}
+@media (max-width: 520px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero p { font-size: 16px; }
+  .card { padding: 22px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#home">МПГУ<span>.</span> РиСО</a>
+    <nav>
+      <a href="#about">О направлении</a>
+      <a href="#admission">Поступление</a>
+      <a href="#study">Обучение</a>
+      <a href="#life">Студенческая жизнь</a>
+      <a href="#career">Карьера</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Московский педагогический государственный университет</div>
+    <h1>Реклама и связи с общественностью — <span>создавай коммуникации будущего</span></h1>
+    <p>Осваивай мир медиа, рекламы и PR. Учись создавать идеи, работать с аудиторией и превращать проекты в реальные истории.</p>
+    <div class="actions">
+      <a class="btn" href="#admission">Узнать о поступлении</a>
+      <a class="btn outline" href="#study">Посмотреть программу</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="split">
+    <div>
+      <div class="section-label">01 / О направлении</div>
+      <h2>Коммуникации, которые <span>меняют мир</span></h2>
+      <p class="lead">Направление «Реклама и связи с общественностью» объединяет творчество, аналитику, стратегическое мышление и работу с современными медиа.</p>
+      <p class="lead">Оно подойдёт тем, кому интересно рассказывать истории, создавать проекты, изучать аудиторию и находить общий язык с людьми.</p>
+    </div>
+    <div class="visual"><strong>ИДЕИ.<br>ЛЮДИ.<br><span style="color:#ff5967">КОММУНИКАЦИИ.</span></strong></div>
+  </div>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>Реклама и PR</h3><p>Основы рекламной деятельности, связи с общественностью и продвижение проектов.</p></article>
+    <article class="card"><div class="number">02</div><h3>Маркетинг</h3><p>Маркетинговые коммуникации, анализ аудитории и медиапланирование.</p></article>
+    <article class="card"><div class="number">03</div><h3>Digital и медиа</h3><p>SMM, копирайтинг, брендинг и работа с цифровыми площадками.</p></article>
+  </div>
+</section>
+
+<div class="dark-section">
+<section id="admission" class="dark-inner">
+  <div class="section-label">02 / Поступление</div>
+  <h2>Твой путь начинается <span>здесь</span></h2>
+  <p class="lead">В этом разделе собрана информация, которая поможет подготовиться к поступлению на бакалавриат.</p>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>ЕГЭ</h3><p>Перечень необходимых предметов и минимальные баллы следует уточнять в правилах приёма МПГУ на нужный год.</p></article>
+    <article class="card"><div class="number">02</div><h3>Бюджет и платное обучение</h3><p>Количество мест и стоимость обучения необходимо проверять по актуальным данным приёмной комиссии.</p></article>
+    <article class="card"><div class="number">03</div><h3>Подача документов</h3><p>Следи за сроками приёма документов и требованиями университета.</p></article>
+  </div>
+  <div class="highlight">Важно: проходные баллы, сроки и количество мест могут меняться каждый год. Проверяй информацию на официальном сайте МПГУ.</div>
+  <div class="actions">
+    <a class="btn" href="https://mpgu.su/" target="_blank" rel="noopener">Официальный сайт МПГУ</a>
+  </div>
+</section>
+</div>
+
+<section id="study">
+  <div class="section-label">03 / Обучение</div>
+  <h2>От теории к <span>реальным проектам</span></h2>
+  <p class="lead">Учебная программа знакомит студентов с инструментами создания рекламных материалов, PR-текстов и коммуникационных стратегий.</p>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>Создание контента</h3><p>Разработка рекламных материалов и подготовка текстов для разных площадок.</p></article>
+    <article class="card"><div class="number">02</div><h3>Работа с аудиторией</h3><p>Анализ целевой аудитории, её интересов и особенностей поведения.</p></article>
+    <article class="card"><div class="number">03</div><h3>Коммуникационные стратегии</h3><p>Планирование продвижения и выбор подходящих каналов коммуникации.</p></article>
+  </div>
+  <div class="highlight">Здесь можно разместить фотографии занятий, студенческих проектов, курсовых работ и практик.</div>
+</section>
+
+<div class="dark-section">
+<section id="life" class="dark-inner">
+  <div class="section-label">04 / Студенческая жизнь</div>
+  <h2>Университет — это <span>больше, чем учёба</span></h2>
+  <p class="lead">В МПГУ можно развивать таланты, участвовать в мероприятиях, находить единомышленников и пробовать себя в новых направлениях.</p>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>Студенческие медиа</h3><p>Работа над публикациями, медиапроектами и университетскими новостями.</p></article>
+    <article class="card"><div class="number">02</div><h3>Творчество</h3><p>Радио, вокальная и танцевальная школы, творческие коллективы.</p></article>
+    <article class="card"><div class="number">03</div><h3>Активности</h3><p>Спортивные секции, киберспортивный клуб и студенческие инициативы.</p></article>
+  </div>
+</section>
+</div>
+
+<section id="career">
+  <div class="section-label">05 / Карьера и перспективы</div>
+  <h2>Профессия, в которой есть <span>пространство для идей</span></h2>
+  <p class="lead">Полученные знания и навыки могут стать основой для профессионального развития в сфере рекламы, PR, маркетинга и цифровых коммуникаций.</p>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>PR и коммуникации</h3><p>PR-специалист, специалист по коммуникациям, сотрудник пресс-службы.</p></article>
+    <article class="card"><div class="number">02</div><h3>Реклама и маркетинг</h3><p>Специалист по рекламе, бренд-менеджер, сотрудник отдела маркетинга.</p></article>
+    <article class="card"><div class="number">03</div><h3>Digital и контент</h3><p>SMM-менеджер, копирайтер, контент-менеджер, специалист digital-команды.</p></article>
+  </div>
+  <div class="highlight">Возможные места работы: рекламные и PR-агентства, медиакомпании, event-агентства и собственные проекты.</div>
+</section>
+
+<div class="dark-section">
+<section id="contacts" class="dark-inner">
+  <div class="section-label">06 / Контакты</div>
+  <h2>Есть вопросы? <span>Свяжись с нами</span></h2>
+  <p class="lead">Уточняй информацию о направлении и поступлении через официальные ресурсы университета.</p>
+  <div class="grid">
+    <article class="card"><h3>МПГУ</h3><p>Официальный сайт университета</p><p><a href="https://mpgu.su/" target="_blank" rel="noopener">mpgu.su</a></p></article>
+    <article class="card"><h3>Институт журналистики</h3><p>Новости и материалы института</p><p><a href="https://vk.ru/mpguijcm" target="_blank" rel="noopener">Сообщество ВКонтакте</a></p></article>
+    <article class="card"><h3>Приёмная комиссия</h3><p>Правила приёма, сроки и документы</p><p>Переходи через официальный сайт МПГУ.</p></article>
+  </div>
+  <div class="highlight">Перед публикацией добавь сюда подтверждённые официальные адрес, телефон и электронную почту института.</div>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="logo">МПГУ<span>.</span> РиСО</div>
+      <p>Реклама и связи с общественностью</p>
+    </div>
+    <div>
+      <p>Учебный проект. Информация требует проверки перед публикацией.</p>
+      <p>© 2026</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
